@@ -1,0 +1,296 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    color:#333;
+}
+
+/* NAVBAR */
+
+.navbar{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#0f172a;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px 8%;
+    background:linear-gradient(to right,#0f172a,#1e293b);
+    color:white;
+    gap:50px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.hero-text span{
+    color:#38bdf8;
+}
+
+.hero-text h2{
+    font-size:28px;
+    margin-bottom:20px;
+    font-weight:500;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0284c7;
+}
+
+.hero-image img{
+    width:350px;
+}
+
+/* SECTION */
+
+.section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+    color:#0f172a;
+}
+
+/* CARD */
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.1);
+    line-height:1.8;
+}
+
+/* EDUCATION */
+
+.education-container{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.edu-card{
+    flex:1;
+    min-width:280px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.1);
+}
+
+.edu-card h3{
+    margin-bottom:15px;
+    color:#2563eb;
+}
+
+.edu-card span{
+    color:gray;
+}
+
+/* SKILLS */
+
+.skills-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.skill-card{
+    background:#2563eb;
+    color:white;
+    padding:15px 30px;
+    border-radius:10px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.skill-card:hover{
+    transform:scale(1.05);
+}
+
+/* PROJECTS */
+
+.project-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.project-card{
+    flex:1;
+    min-width:280px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.1);
+}
+
+.project-card h3{
+    margin-bottom:15px;
+    color:#2563eb;
+}
+
+/* JOBS */
+
+.job-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.job-card{
+    flex:1;
+    min-width:280px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.1);
+}
+
+.job-card h3{
+    margin-bottom:15px;
+    color:#2563eb;
+}
+
+.job-card p{
+    margin-bottom:15px;
+    line-height:1.7;
+}
+
+.job-card ul{
+    padding-left:20px;
+}
+
+.job-card li{
+    margin-bottom:10px;
+}
+
+/* CONTACT */
+
+.contact-card{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.contact-card p{
+    margin-bottom:15px;
+    font-size:18px;
+}
+
+.social-links{
+    margin-top:25px;
+}
+
+.social-links a{
+    text-decoration:none;
+    margin:0 15px;
+    color:#2563eb;
+    font-weight:600;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-text h1{
+        font-size:42px;
+    }
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
